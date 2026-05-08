@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Regen Biologics</title>
+  <meta name="description" content="Regen Biologics - Official Purgo Biologics distributors in the UK, supplying top tier Porcine bone grafts, resorbable collagen membranes, PTFE membranes and sutures.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Homepage-specific styles */
+    .hero {
+      padding: 3% 0;
+      text-align: center;
+      background-color: var(--color-bg);
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-family: var(--font-heading);
+      font-size: 64px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--color-secondary);
+      margin-bottom: 40px;
+    }
+
+    .hero-image {
+      width: 100%;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .intro {
+      padding: 2% 0;
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .intro-label {
+      width: 100%;
+      padding: 0 20px;
+    }
+
+    .intro-label h2 {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-secondary);
+      margin-bottom: 10px;
+    }
+
+    .intro-content {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .intro-heading {
+      width: 50%;
+      padding: 0 20px;
+    }
+
+    .intro-heading h2 {
+      font-family: var(--font-heading);
+      font-size: 40px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--color-secondary);
+    }
+
+    .intro-text {
+      width: 50%;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    .intro-text p {
+      font-size: 14px;
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .products-overview {
+      padding: 0 20px 60px;
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .product-card {
+      flex: 1;
+      min-width: 280px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card h2 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--color-primary);
+      margin-bottom: 10px;
+    }
+
+    .product-card .card-subtitle {
+      font-size: 14px;
+      color: var(--color-text);
+      margin-bottom: 8px;
+    }
+
+    .product-card ul {
+      font-size: 14px;
+      color: var(--color-text);
+      padding-left: 18px;
+    }
+
+    .product-card ul li {
+      margin-bottom: 6px;
+    }
+
+    .product-card .card-link {
+      color: var(--color-primary);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .featured {
+      padding: 3% 0;
+      max-width: 1240px;
+      margin: 0 auto;
+      background-color: #fff;
+    }
+
+    .featured-top {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0 20px;
+    }
+
+    .featured-label {
+      width: 100%;
+      margin-bottom: 5px;
+    }
+
+    .featured-label h2 {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--color-secondary);
+    }
+
+    .featured-heading {
+      width: 50%;
+    }
+
+    .featured-heading h2 {
+      font-family: var(--font-heading);
+      font-size: 40px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--color-secondary);
+    }
+
+    .featured-desc {
+      width: 50%;
+      display: flex;
+      align-items: center;
+    }
+
+    .featured-desc p {
+      font-size: 14px;
+      color: var(--color-text);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 30px;
+      padding: 0 20px;
+    }
+
+    .product-grid-item {
+      border: 1px solid #F3F3F3;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .product-grid-item .product-image {
+      width: 100%;
+      height: 300px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #F3F3F3;
+    }
+
+    .product-grid-item .product-image img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .product-grid-item .product-info {
+      padding: 0 15px 15px;
+    }
+
+    .product-grid-item .product-title {
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0.9px;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .product-grid-item .product-title a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    .product-grid-item .product-price {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--color-secondary);
+      margin-bottom: 8px;
+    }
+
+    .product-grid-item .product-price a {
+      color: var(--color-secondary);
+      text-decoration: none;
+    }
+
+    .product-grid-item .product-arrow svg {
+      width: 27px;
+      height: 27px;
+    }
+
+    .view-all-wrapper {
+      text-align: center;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      padding: 0 20px;
+    }
+
+    .view-all-btn {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--color-secondary);
+      border: none;
+      border-bottom: 1px solid var(--color-accent);
+      background: transparent;
+      padding: 0 0 5px 0;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .view-all-btn:hover {
+      color: var(--color-primary);
+    }
+
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .product-grid-item {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-grid-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+
+    @media (max-width: 1024px) {
+      .hero h2 { font-size: 50px; }
+      .intro-heading h2 { font-size: 34px; }
+      .featured-heading h2 { font-size: 34px; }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 767px) {
+      .hero { padding: 5% 0; }
+      .hero h2 { font-size: 32px; margin-bottom: 24px; }
+      .intro { padding: 5% 0; }
+      .intro-label { padding: 0 16px; }
+      .intro-heading { width: 100%; padding: 0 16px; }
+      .intro-text { width: 100%; padding: 0 16px; margin-top: 12px; display: flex; }
+      .intro-heading h2 { font-size: 28px; }
+      .products-overview { flex-direction: column; padding: 0 16px 40px; gap: 16px; }
+      .product-card { min-width: 100%; }
+      .product-card:hover { transform: none; }
+      .featured-top { padding: 0 16px; }
+      .featured-heading { width: 100%; }
+      .featured-heading h2 { font-size: 28px; }
+      .featured-desc { width: 100%; margin-top: 12px; display: flex; }
+      .product-grid { grid-template-columns: 1fr; padding: 0 16px; }
+      .product-grid-item:hover { transform: none; }
+      .product-grid-item .product-image { height: 220px; }
+      .view-all-wrapper { padding: 0 16px; }
+    }
+
+    @media (max-width: 400px) {
+      .hero h2 { font-size: 28px; }
+      .intro-heading h2 { font-size: 24px; }
+      .featured-heading h2 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="Regen Biologics" width="888" height="242">
+      </a>
+
+      <button class="menu-toggle" aria-label="Menu Toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="catalogue.html" class="btn-shop">Catalogue</a>
+        <div class="lang-switch">
+          <a href="index.html" class="lang-active">EN</a>
+          <span class="lang-sep">|</span>
+          <a href="it/index.html">IT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h2>Advanced Solutions for<br><span class="colored">Bone Regeneration</span></h2>
+      <img src="images/hero-bg.png" alt="Regen Biologics Products" class="hero-image" width="2392" height="814">
+    </div>
+  </section>
+
+  <!-- ===== INTRO SECTION ===== -->
+  <section class="intro">
+    <div class="intro-label">
+      <h2>Introduction</h2>
+    </div>
+    <div class="intro-content">
+      <div class="intro-heading">
+        <h2>Revolutionizing <span class="colored">Bone Reconstruction </span>with Science</h2>
+      </div>
+      <div class="intro-text">
+        <p><strong>Regen Biologics &ndash; Official Purgo Biologics distributors in the UK</strong>, supplying top tier Porcine bone grafts, resorbable collagen membranes, PTFE membranes and sutures to the UK Implant, Oral Surgery and Periodontology Specialist.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS OVERVIEW (3 Cards) ===== -->
+  <section class="products-overview">
+    <!-- Card 1: Bone Grafting Products -->
+    <div class="product-card">
+      <div>
+        <h2>Bone Grafting Products for Healthcare Professionals</h2>
+        <p class="card-subtitle">Our products include:</p>
+        <ul>
+          <li><a href="catalogue.html" class="card-link"><u><b>THE Graft</b></u> &ndash;</a> Natural bone mineral matrix made from porcine bone by removing organic components.</li>
+          <li><a href="catalogue.html" class="card-link"><u><b>THE Cover</b></u> &ndash;</a> a resorbable collagen membrane consisting porcine tissues which are similar to human collagen phylogenetically.</li>
+        </ul>
+        <ul>
+          <li><a href="catalogue.html" class="card-link"><u><b>OpenTex&reg;-TR with titanium frame</b></u> &ndash;</a> Membrane is composed of 100% polytetrafluoroethylene (PTFE) sheet and grade 1 titanium frame, which are biologically inert and tissue compatible.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Card 2: Professional Training -->
+    <div class="product-card">
+      <div>
+        <h2>Professional Training<br>&amp; Support</h2>
+        <p class="card-subtitle">Training Services Include:</p>
+        <ul>
+          <li>Hands-on workshops and seminars.</li>
+          <li>Online training modules and resources.</li>
+          <li>Clinical support during initial product implementations.</li>
+          <li>Ongoing consultation for complex cases.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Card 3: R&D Collaboration -->
+    <div class="product-card">
+      <div>
+        <h2>Research &amp; Development<br>Collaboration</h2>
+        <p class="card-subtitle">Collaboration Offered:</p>
+        <ul>
+          <li>Clinical research partnerships.</li>
+          <li>Collaborative product development.</li>
+          <li>Access to cutting-edge materials for experimental use.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS SECTION ===== -->
+  <section class="featured">
+    <div class="featured-top">
+      <div class="featured-label">
+        <h2>Featured products</h2>
+      </div>
+      <div class="featured-heading">
+        <h2>Innovative <span class="colored">Bone <br>Grafting </span>Solutions</h2>
+      </div>
+      <div class="featured-desc">
+        <p>As the <strong>Official Purgo Biologics distributors in the UK</strong>, we deliver premium biomaterials &ndash; including The Graft, The Graft Collagen, The Cover, The OpenTex PTFE membranes and the Biotex PTFE sutures.</p>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-grid-item">
+        <a href="catalogue.html" class="product-image">
+          <img src="images/the-graft.png" alt="THE Graft Natural Bone Substitute" width="844" height="712">
+        </a>
+        <div class="product-info">
+          <h3 class="product-title"><a href="catalogue.html">THE Graft Natural Bone Substitute</a></h3>
+          <p class="product-price">Contact us for pricing</p>
+          <a href="catalogue.html" class="product-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><mask id="arrow1" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#D9D9D9"></rect></mask><g mask="url(#arrow1)"><path d="M13.8462 17.6537L12.7923 16.5692L16.6115 12.7499H4.5V11.2499H16.6115L12.7923 7.43069L13.8462 6.34619L19.5 11.9999L13.8462 17.6537Z" fill="#93929E"></path></g></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-grid-item">
+        <a href="catalogue.html" class="product-image">
+          <img src="images/the-graft-syringe.png" alt="THE Graft Syringe" width="500" height="142">
+        </a>
+        <div class="product-info">
+          <h3 class="product-title"><a href="catalogue.html">THE Graft Syringe</a></h3>
+          <p class="product-price">Contact us for pricing</p>
+          <a href="catalogue.html" class="product-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><mask id="arrow2" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#D9D9D9"></rect></mask><g mask="url(#arrow2)"><path d="M13.8462 17.6537L12.7923 16.5692L16.6115 12.7499H4.5V11.2499H16.6115L12.7923 7.43069L13.8462 6.34619L19.5 11.9999L13.8462 17.6537Z" fill="#93929E"></path></g></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-grid-item">
+        <a href="catalogue.html" class="product-image">
+          <img src="images/cover-xtend.png" alt="THE Cover Xtend Collagen Membrane" width="1466" height="1080">
+        </a>
+        <div class="product-info">
+          <h3 class="product-title"><a href="catalogue.html">THE Cover Xtend Collagen Membrane</a></h3>
+          <p class="product-price">Contact us for pricing</p>
+          <a href="catalogue.html" class="product-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><mask id="arrow3" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#D9D9D9"></rect></mask><g mask="url(#arrow3)"><path d="M13.8462 17.6537L12.7923 16.5692L16.6115 12.7499H4.5V11.2499H16.6115L12.7923 7.43069L13.8462 6.34619L19.5 11.9999L13.8462 17.6537Z" fill="#93929E"></path></g></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="view-all-wrapper">
+      <a href="catalogue.html" class="view-all-btn">View All Products</a>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-heading">
+        <h2>Ready to Enhance <br>Your Bone Grafting <br>Procedures?</h2>
+      </div>
+      <div class="cta-action">
+        <a href="contact.html" class="cta-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <!-- Brand Column -->
+      <div class="footer-col footer-brand">
+        <img src="images/logo.png" alt="Regen Biologics" width="888" height="242">
+        <p>Monday &ndash; Friday: 9:00 AM &ndash; 6:00 PM (GMT)<br>Saturday &amp; Sunday: Closed</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalogue.html">Shop</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.16667 3.3335H7.5L9.16667 7.50016L7.08333 8.75016C7.9758 10.5598 9.44039 12.0244 11.25 12.9168L12.5 10.8335L16.6667 12.5002V15.8335C16.6667 16.2755 16.4911 16.6994 16.1785 17.012C15.866 17.3246 15.442 17.5002 15 17.5002C11.7494 17.3026 8.68346 15.9222 6.38069 13.6195C4.07792 11.3167 2.69754 8.25078 2.5 5.00016C2.5 4.55814 2.67559 4.13421 2.98816 3.82165C3.30072 3.50909 3.72464 3.3335 4.16667 3.3335Z" stroke="#C11E84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <a href="tel:+447496969255">+44 74969 69255</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18.3334 5.00016C18.3334 4.0835 17.5834 3.3335 16.6667 3.3335H3.33335C2.41669 3.3335 1.66669 4.0835 1.66669 5.00016V15.0002C1.66669 15.9168 2.41669 16.6668 3.33335 16.6668H16.6667C17.5834 16.6668 18.3334 15.9168 18.3334 15.0002V5.00016ZM16.6667 5.00016L10 9.16683L3.33335 5.00016H16.6667ZM16.6667 15.0002H3.33335V6.66683L10 10.8335L16.6667 6.66683V15.0002Z" fill="#C11E84"></path></svg>
+          <a href="mailto:hello@regenbiologics.co.uk">hello@regenbiologics.co.uk</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>Copyright 2024 &copy; Regen: Biologics. All Rights Reserved. <br><a href="#">Terms and Conditions</a> | <a href="#">Privacy Policy</a> | <a href="#">Returns Policy</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

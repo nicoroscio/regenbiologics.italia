@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Regen Biologics</title>
+  <meta name="description" content="Contact Regen Biologics - Get in touch with us.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="Regen Biologics" width="888" height="242">
+      </a>
+      <button class="menu-toggle" aria-label="Menu Toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="catalogue.html" class="btn-shop">Catalogue</a>
+        <div class="lang-switch">
+          <a href="contact.html" class="lang-active">EN</a>
+          <span class="lang-sep">|</span>
+          <a href="it/contact.html">IT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <h2>Contact Us - <br><span class="colored">Regen</span> Biologics</h2>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <div class="contact-layout">
+    <!-- Contact Form -->
+    <div class="contact-form-col">
+      <h2>Contact Form</h2>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+        <div class="form-group">
+          <label for="name">Name <span style="color: var(--color-primary);">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Name *" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone <span style="color: var(--color-primary);">*</span></label>
+          <input type="text" id="phone" name="phone" placeholder="Phone*" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email <span style="color: var(--color-primary);">*</span></label>
+          <input type="email" id="email" name="email" placeholder="Email Address*" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Subject">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Message" rows="10"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info-col">
+      <div class="contact-info-box">
+        <div class="info-icon-row">
+          <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none"><g clip-path="url(#clip0_contact)"><path d="M2.70824 12.565L7.45174 7.80379C7.73337 7.52197 8.08755 7.55859 8.31439 7.78562L17.9805 17.4608C18.3283 17.8089 18.3283 18.3734 17.9805 18.7217L12.6967 24.0104C11.9953 24.7124 11.9953 25.8506 12.6967 26.5527L24.108 37.9747C24.7048 38.5721 25.6726 38.5721 26.2694 37.9747L31.8748 32.364C32.2226 32.0159 32.7865 32.0159 33.1345 32.364L42.6594 41.8979C43.0072 42.246 43.0072 42.8105 42.6594 43.1588C36.5732 50.2967 29.7786 52.5719 22.8957 46.4865L3.34571 26.9183C-2.12812 21.1757 0.199391 14.9099 2.70824 12.565Z" fill="#C11E84"></path><path d="M46.1446 0H27.2101C25.0817 0 23.3564 1.72696 23.3564 3.85722V11.8835C23.3564 14.0137 25.0817 15.7407 27.2101 15.7407H28.9343C29.0114 15.7407 29.0827 15.7819 29.1213 15.8487L31.4633 19.909C31.7457 20.3984 32.4514 20.3984 32.7337 19.909L35.0758 15.8487C35.1143 15.7818 35.1856 15.7407 35.2628 15.7407H46.1446C48.2729 15.7407 49.9982 14.0137 49.9982 11.8835V3.85722C49.9982 1.72696 48.2729 0 46.1446 0ZM30.8975 9.32871C29.8749 9.4577 29.0148 8.59691 29.1437 7.57333C29.2315 6.87591 29.7942 6.31275 30.491 6.22487C31.5136 6.09587 32.3736 6.95666 32.2447 7.98024C32.157 8.67767 31.5943 9.24082 30.8975 9.32871ZM36.8288 9.32871C35.8062 9.4577 34.9462 8.59691 35.0751 7.57333C35.1629 6.87591 35.7255 6.31275 36.4224 6.22487C37.445 6.09587 38.305 6.95666 38.1761 7.98024C38.0883 8.67767 37.5256 9.24082 36.8288 9.32871ZM42.7601 9.32871C41.7375 9.4577 40.8775 8.59691 41.0064 7.57333C41.0942 6.87591 41.6568 6.31275 42.3537 6.22487C43.3763 6.09587 44.2363 6.95666 44.1074 7.98024C44.0195 8.67767 43.4569 9.24082 42.7601 9.32871Z" fill="#93929E"></path></g><defs><clipPath id="clip0_contact"><rect width="50" height="50" fill="white"></rect></clipPath></defs></svg>
+          <div>
+            <h3><a href="tel:+447496969255" style="color: var(--color-primary); text-decoration: none;">+44 74969 69255</a></h3>
+            <p style="font-size: 13px; color: var(--color-text);">Info Center</p>
+          </div>
+        </div>
+
+        <h4>Company</h4>
+        <div class="contact-info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.16667 3.3335H7.5L9.16667 7.50016L7.08333 8.75016C7.9758 10.5598 9.44039 12.0244 11.25 12.9168L12.5 10.8335L16.6667 12.5002V15.8335C16.6667 16.2755 16.4911 16.6994 16.1785 17.012C15.866 17.3246 15.442 17.5002 15 17.5002C11.7494 17.3026 8.68346 15.9222 6.38069 13.6195C4.07792 11.3167 2.69754 8.25078 2.5 5.00016C2.5 4.55814 2.67559 4.13421 2.98816 3.82165C3.30072 3.50909 3.72464 3.3335 4.16667 3.3335Z" stroke="#C11E84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <a href="tel:+447496969255">+44 74969 69255</a>
+        </div>
+        <div class="contact-info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18.3334 5.00016C18.3334 4.0835 17.5834 3.3335 16.6667 3.3335H3.33335C2.41669 3.3335 1.66669 4.0835 1.66669 5.00016V15.0002C1.66669 15.9168 2.41669 16.6668 3.33335 16.6668H16.6667C17.5834 16.6668 18.3334 15.9168 18.3334 15.0002V5.00016ZM16.6667 5.00016L10 9.16683L3.33335 5.00016H16.6667ZM16.6667 15.0002H3.33335V6.66683L10 10.8335L16.6667 6.66683V15.0002Z" fill="#C11E84"></path></svg>
+          <a href="mailto:hello@regenbiologics.co.uk">hello@regenbiologics.co.uk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <img src="images/logo.png" alt="Regen Biologics" width="888" height="242">
+        <p>Monday &ndash; Friday: 9:00 AM &ndash; 6:00 PM (GMT)<br>Saturday &amp; Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalogue.html">Shop</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.16667 3.3335H7.5L9.16667 7.50016L7.08333 8.75016C7.9758 10.5598 9.44039 12.0244 11.25 12.9168L12.5 10.8335L16.6667 12.5002V15.8335C16.6667 16.2755 16.4911 16.6994 16.1785 17.012C15.866 17.3246 15.442 17.5002 15 17.5002C11.7494 17.3026 8.68346 15.9222 6.38069 13.6195C4.07792 11.3167 2.69754 8.25078 2.5 5.00016C2.5 4.55814 2.67559 4.13421 2.98816 3.82165C3.30072 3.50909 3.72464 3.3335 4.16667 3.3335Z" stroke="#C11E84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <a href="tel:+447496969255">+44 74969 69255</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18.3334 5.00016C18.3334 4.0835 17.5834 3.3335 16.6667 3.3335H3.33335C2.41669 3.3335 1.66669 4.0835 1.66669 5.00016V15.0002C1.66669 15.9168 2.41669 16.6668 3.33335 16.6668H16.6667C17.5834 16.6668 18.3334 15.9168 18.3334 15.0002V5.00016ZM16.6667 5.00016L10 9.16683L3.33335 5.00016H16.6667ZM16.6667 15.0002H3.33335V6.66683L10 10.8335L16.6667 6.66683V15.0002Z" fill="#C11E84"></path></svg>
+          <a href="mailto:hello@regenbiologics.co.uk">hello@regenbiologics.co.uk</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright 2024 &copy; Regen: Biologics. All Rights Reserved. <br><a href="#">Terms and Conditions</a> | <a href="#">Privacy Policy</a> | <a href="#">Returns Policy</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

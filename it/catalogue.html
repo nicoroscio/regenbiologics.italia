@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogo Prodotti - Regen Biologics</title>
+  <meta name="description" content="Catalogo Prodotti Regen Biologics - Sfoglia la nostra gamma completa di materiali per innesto osseo, membrane, suture e apparecchiature diagnostiche.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .catalogue-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; padding: 0 20px 60px; }
+    .catalogue-item { background: #fff; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; animation: fadeInUp 0.8s ease-out; }
+    .catalogue-item-image { width: 100%; height: 280px; display: flex; align-items: center; justify-content: center; padding: 20px; border-bottom: 1px solid #F3F3F3; }
+    .catalogue-item-image img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .catalogue-item-info { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+    .catalogue-item-info h3 { font-family: var(--font-heading); font-size: 18px; font-weight: 400; color: var(--color-primary); margin-bottom: 12px; line-height: 1.3; }
+    .catalogue-item-info p { font-size: 14px; color: var(--color-text); margin-bottom: 16px; flex: 1; }
+    .catalogue-item-info .enquire-btn { display: inline-block; background: var(--color-primary); color: #fff; font-family: var(--font-body); font-size: 14px; font-weight: 500; padding: 12px 20px; text-decoration: none; text-align: center; transition: opacity 0.3s; align-self: flex-start; }
+    .catalogue-item-info .enquire-btn:hover { opacity: 0.85; color: #fff; }
+    .catalogue-category { max-width: 1240px; margin: 0 auto; padding: 0 20px 15px; }
+    .catalogue-category h2 { font-family: var(--font-heading); font-size: 28px; font-weight: 400; color: var(--color-secondary); padding-bottom: 10px; border-bottom: 2px solid var(--color-primary); display: inline-block; }
+    .catalogue-item { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .catalogue-item:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    @media (max-width: 1024px) { .catalogue-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 767px) { .catalogue-grid { grid-template-columns: 1fr; padding: 0 16px 40px; gap: 16px; } .catalogue-category { padding: 0 16px 12px; } .catalogue-category h2 { font-size: 22px; } .catalogue-item-image { height: 220px; } .catalogue-item:hover { transform: none; } .catalogue-item-info .enquire-btn { width: 100%; text-align: center; padding: 14px 20px; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="../images/logo.png" alt="Regen Biologics" width="888" height="242">
+      </a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.header-nav').classList.toggle('open')">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Chi Siamo</a></li>
+          <li><a href="services.html">Servizi</a></li>
+          <li><a href="education.html">Formazione</a></li>
+          <li><a href="contact.html">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="catalogue.html" class="btn-shop active">Catalogo</a>
+        <div class="lang-switch">
+          <a href="../catalogue.html">EN</a>
+          <span class="lang-sep">|</span>
+          <a href="catalogue.html" class="lang-active">IT</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <h2>Catalogo Prodotti - <br><span class="colored">Regen</span> Biologics</h2>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-row">
+      <div class="section-label"><h2>I Nostri Prodotti</h2></div>
+    </div>
+    <div class="section-row">
+      <div class="section-heading">
+        <h2><span class="colored">Biomateriali</span> Premium per la Rigenerazione Ossea e dei Tessuti Molli</h2>
+      </div>
+      <div class="section-text">
+        <p>Come distributore ufficiale Purgo Biologics nel Regno Unito, forniamo una gamma completa di materiali per innesto osseo, membrane in collagene, membrane in PTFE, suture e apparecchiature diagnostiche. Contattaci per prezzi e disponibilit&agrave;.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="catalogue-category"><h2>Materiali per Innesto Osseo</h2></div>
+  <div class="catalogue-grid">
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/the-graft-bone.png" alt="THE Graft Sostituto Osseo Naturale"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Graft Sostituto Osseo Naturale</h3>
+        <p>Matrice minerale ossea naturale ottenuta da osso suino mediante rimozione dei componenti organici.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/the-graft-syringe-shop.png" alt="THE Graft Siringa"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Graft Siringa</h3>
+        <p>Sistema di erogazione in siringa pre-caricata per un posizionamento dell&rsquo;innesto osseo comodo e preciso.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/graft-collagen-block.png" alt="THE Graft Blocco di Collagene"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Graft Blocco di Collagene</h3>
+        <p>Blocco di innesto osseo che combina minerale osseo naturale con collagene per supporto strutturale.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="catalogue-category"><h2>Membrane</h2></div>
+  <div class="catalogue-grid">
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/cover-flex.jpg" alt="THE Cover Flex Membrana in Collagene"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Cover Flex Membrana in Collagene (0,3mm)</h3>
+        <p>Membrana in collagene riassorbibile costituita da tessuti suini, filogeneticamente simili al collagene umano.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/cover-flex.jpg" alt="THE Cover Stiff Membrana in Collagene"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Cover Stiff Membrana in Collagene (0,5mm)</h3>
+        <p>Membrana in collagene riassorbibile pi&ugrave; spessa che fornisce maggiore rigidit&agrave; strutturale per la rigenerazione ossea guidata.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/cover-xtend-shop.png" alt="THE Cover Xtend Membrana in Collagene"></div>
+      <div class="catalogue-item-info">
+        <h3>THE Cover Xtend Membrana in Collagene</h3>
+        <p>Membrana in collagene a riassorbimento esteso per una funzione barriera prolungata nelle procedure di rigenerazione ossea.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/opentex-textured.jpg" alt="OpenTex Membrana Testurizzata"></div>
+      <div class="catalogue-item-info">
+        <h3>OpenTex Membrana Testurizzata</h3>
+        <p>Membrana in PTFE non riassorbibile con superficie testurizzata per una migliore integrazione tissutale.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/opentex-tr.png" alt="OpenTex TR Membrana Rinforzata in Titanio"></div>
+      <div class="catalogue-item-info">
+        <h3>OpenTex TR (Rinforzata in Titanio) Membrana</h3>
+        <p>Membrana in PTFE con telaio in titanio di grado 1, biologicamente inerte e compatibile con i tessuti per il mantenimento dello spazio.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="catalogue-category"><h2>Suture</h2></div>
+  <div class="catalogue-grid">
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/biotex-suture.webp" alt="Biotex Sutura Non Riassorbibile in PTFE"></div>
+      <div class="catalogue-item-info">
+        <h3>Biotex Sutura Non Riassorbibile in PTFE</h3>
+        <p>Sutura in PTFE di alta qualit&agrave; progettata per l&rsquo;uso nella rigenerazione ossea guidata e nelle procedure di fissaggio delle membrane.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="catalogue-category"><h2>Linkor Analisi del Sangue alla Poltrona</h2></div>
+  <div class="catalogue-grid">
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/linkor-analyser.png" alt="Linkor Analizzatore Multifunzionale"></div>
+      <div class="catalogue-item-info">
+        <h3>Linkor Analizzatore Multifunzionale</h3>
+        <p>Dispositivo compatto per analisi del sangue alla poltrona per diagnostica rapida nella pratica clinica.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+    <div class="catalogue-item">
+      <div class="catalogue-item-image"><img src="../images/linkor-test-kits.png" alt="Linkor Kit di Test"></div>
+      <div class="catalogue-item-info">
+        <h3>Linkor Kit di Test</h3>
+        <p>Kit di reagenti compatibili con l&rsquo;Analizzatore Multifunzionale Linkor per una gamma di analisi del sangue alla poltrona.</p>
+        <a href="contact.html" class="enquire-btn">Richiedi Informazioni</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-heading">
+        <h2>Interessato ai<br>Nostri Prodotti?</h2>
+      </div>
+      <div class="cta-action">
+        <a href="contact.html" class="cta-btn">Contattaci</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <img src="../images/logo.png" alt="Regen Biologics" width="888" height="242">
+        <p>Luned&igrave; &ndash; Venerd&igrave;: 9:00 &ndash; 18:00 (GMT)<br>Sabato &amp; Domenica: Chiuso</p>
+      </div>
+      <div class="footer-col">
+        <h3>Link Rapidi</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Chi Siamo</a></li>
+          <li><a href="catalogue.html">Catalogo</a></li>
+          <li><a href="services.html">Servizi</a></li>
+          <li><a href="contact.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contatti</h3>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.16667 3.3335H7.5L9.16667 7.50016L7.08333 8.75016C7.9758 10.5598 9.44039 12.0244 11.25 12.9168L12.5 10.8335L16.6667 12.5002V15.8335C16.6667 16.2755 16.4911 16.6994 16.1785 17.012C15.866 17.3246 15.442 17.5002 15 17.5002C11.7494 17.3026 8.68346 15.9222 6.38069 13.6195C4.07792 11.3167 2.69754 8.25078 2.5 5.00016C2.5 4.55814 2.67559 4.13421 2.98816 3.82165C3.30072 3.50909 3.72464 3.3335 4.16667 3.3335Z" stroke="#C11E84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <a href="tel:+447496969255">+44 74969 69255</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18.3334 5.00016C18.3334 4.0835 17.5834 3.3335 16.6667 3.3335H3.33335C2.41669 3.3335 1.66669 4.0835 1.66669 5.00016V15.0002C1.66669 15.9168 2.41669 16.6668 3.33335 16.6668H16.6667C17.5834 16.6668 18.3334 15.9168 18.3334 15.0002V5.00016ZM16.6667 5.00016L10 9.16683L3.33335 5.00016H16.6667ZM16.6667 15.0002H3.33335V6.66683L10 10.8335L16.6667 6.66683V15.0002Z" fill="#C11E84"></path></svg>
+          <a href="mailto:hello@regenbiologics.co.uk">hello@regenbiologics.co.uk</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright 2024 &copy; Regen: Biologics. Tutti i Diritti Riservati. <br><a href="#">Termini e Condizioni</a> | <a href="#">Privacy Policy</a> | <a href="#">Politica di Reso</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
